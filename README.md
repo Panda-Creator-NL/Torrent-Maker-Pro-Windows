@@ -43,6 +43,14 @@ Because this application is an independent release without a paid Microsoft code
 
 ---
 
+## 💬 Contact & Feedback
+
+Found a bug or have a feature request? Open an Issue on this GitHub repository or reach out directly via the support page:
+
+[![Contact & Support](https://img.shields.io/badge/Contact-Support%20Page-8A2BE2?style=for-the-badge)](https://panda-creator-support-page.duckdns.org/)
+
+---
+
 ## ☕ Support the Creator
 
 If you find this tool useful and want to support future updates and projects, feel free to leave a donation:
